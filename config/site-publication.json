@@ -148,12 +148,12 @@
   "source": {
     "commit": null,
     "modified": true,
-    "snapshot": "3281f3cf71144e1e4c456f01bba53f176a206f646493b01a97b3d05592a5eca4",
-    "fingerprint": "b499d83a73fbb6481c0bef22febbe484b118f66f05dd2b0e7ea7f4f251634b6d"
+    "snapshot": "a82e5749704993c1fccf6f0bb0670f27a58bbdbc73a24612baea93b61d696b39",
+    "fingerprint": "ab4442d0f1a0f4dbc3298958623f7532b86be7201819cbb001d5c0738fd69114"
   },
   "appVersion": "1.27.0-test.8",
   "siteId": "a11a3e3b-dfef-4ab2-859f-7aafbfa1a44c",
-  "revision": "64284ddb-ab95-4b24-b8fd-2e54332becc0",
-  "publishedAt": "2026-12-04T21:02:00.159Z",
-  "title": "Studio Publish QA (Synthetic Only) - Update 1"
+  "revision": "d9a454ac-6452-4a7e-bdc0-5e9ffd2137b6",
+  "publishedAt": "2026-12-04T21:07:00.959Z",
+  "title": "Studio Publish QA (Synthetic Only) - Stop Test"
 }
