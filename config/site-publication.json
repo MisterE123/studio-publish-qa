@@ -6,13 +6,13 @@
     ".nojekyll",
     "README.txt",
     "assets/rolldown-runtime-hePW80VL.js",
-    "assets/runtime-Bbe5eKCE.js",
-    "assets/tour-navigation-BAkq3ENi.js",
-    "assets/tour-navigation-OkCLa5ZG.css",
-    "assets/view-authoring-D9pzpFuI.js",
-    "assets/viewer-CqdKClwD.js",
+    "assets/runtime-C-Aa9iTN.js",
+    "assets/tour-navigation-DE2U1LaK.css",
+    "assets/tour-navigation-DqNmGwxH.js",
+    "assets/view-authoring-Hee8D1PV.js",
+    "assets/viewer-B5utzDpR.js",
     "assets/viewer-Db5PkCHP.css",
-    "assets/wrist-settings-Bb02_vpn.js",
+    "assets/wrist-settings-B1CpEmBI.js",
     "config/hosting.json",
     "config/site-publication.json",
     "config/tour.json",
@@ -148,12 +148,12 @@
   "source": {
     "commit": null,
     "modified": true,
-    "snapshot": "ce4b8383fcaf2abf33d9a7f4db7739144538ce8ff43f8eaf0f8f01f8b34bc337",
-    "fingerprint": "37a38d7c334b75ec34c497ceab702f00d41f4af5201da871bb9c5ec79a657081"
+    "snapshot": "b9c93ae13a90eb39f14fcdfa11727b65cffa4e9776bf1728a7abd653516994c4",
+    "fingerprint": "b1e14f6994b6cf480e2b09d1e358a7362c905ec3a753e086e3969a9459a4926b"
   },
-  "appVersion": "1.27.0-test.10",
+  "appVersion": "1.27.0-test.11",
   "siteId": "a11a3e3b-dfef-4ab2-859f-7aafbfa1a44c",
-  "revision": "833adb9c-3f56-4944-94e5-41c48b1431d4",
-  "publishedAt": "2026-12-04T22:27:27.355Z",
-  "title": "Studio Publish QA (Synthetic Only) - Recovered Stop and Continue"
+  "revision": "e7c71ba7-eb8e-470f-871b-36b080dfb472",
+  "publishedAt": "2026-12-04T23:27:52.171Z",
+  "title": "Studio Publish QA (Synthetic Only) - Test 11 Edit One"
 }
