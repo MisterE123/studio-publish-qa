@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "title": "Studio Publish QA (Synthetic Only)",
+  "description": "A new perspective. A place to explore.",
+  "cover": "",
+  "startScene": "north",
+  "scenes": [
+    {
+      "id": "north",
+      "name": "QA North",
+      "source": "north.sog",
+      "thumbnail": "media/north.png",
+      "thumbnailMode": "custom",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "collider": "",
+      "colliderTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "modes": [
+        "jumps",
+        "fly"
+      ],
+      "entry": "start",
+      "walkStart": "start",
+      "viewpoints": [
+        {
+          "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/qH1jAAAAEklEQVR42mNk+M9QzwAEjDAGACCDAv8cI7IoAAAAAElFTkSuQmCC",
+          "id": "start",
+          "name": "QA North Entry",
+          "position": [
+            0,
+            1.7,
+            3
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/qH1jAAAAEklEQVR42mNk+M9QzwAEjDAGACCDAv8cI7IoAAAAAElFTkSuQmCC",
+          "id": "detail",
+          "name": "QA North Detail",
+          "position": [
+            0.2,
+            1.65,
+            2.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "link-north",
+          "label": "Go south",
+          "position": [
+            0.3,
+            1.6,
+            0
+          ],
+          "kind": "scene",
+          "target": "south",
+          "viewpoint": "start"
+        },
+        {
+          "id": "note",
+          "label": "Synthetic Note",
+          "position": [
+            0,
+            1,
+            0
+          ],
+          "kind": "page",
+          "target": "qa-note"
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "QA South",
+      "source": "south.sog",
+      "thumbnail": "media/south.png",
+      "thumbnailMode": "custom",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "collider": "",
+      "colliderTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "modes": [
+        "jumps",
+        "fly"
+      ],
+      "entry": "start",
+      "walkStart": "start",
+      "viewpoints": [
+        {
+          "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/qH1jAAAAEklEQVR42mNk+M9QzwAEjDAGACCDAv8cI7IoAAAAAElFTkSuQmCC",
+          "id": "start",
+          "name": "QA South Entry",
+          "position": [
+            0,
+            1.7,
+            3
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/qH1jAAAAEklEQVR42mNk+M9QzwAEjDAGACCDAv8cI7IoAAAAAElFTkSuQmCC",
+          "id": "detail",
+          "name": "QA South Detail",
+          "position": [
+            0.2,
+            1.65,
+            2.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "link-south",
+          "label": "Go north",
+          "position": [
+            0.3,
+            1.6,
+            0
+          ],
+          "kind": "scene",
+          "target": "north",
+          "viewpoint": "start"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "qa-note",
+      "title": "Synthetic Note",
+      "html": "",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No real tour data.",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
